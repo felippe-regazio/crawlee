@@ -1,0 +1,22 @@
+{
+  "name": "crawlee",
+  "version": "1.0.0",
+  "description": "A badass recursive crawler",
+  "main": "./src/index.js",
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "test": "concurrently 'serve --no-port-switching -L -p 8000 ./tests/pages' 'node ./tests/index.mjs'"
+  },
+  "bin": {
+    "crawlee": "./src/cli.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.39.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "serve": "^14.2.6"
+  }
+}
